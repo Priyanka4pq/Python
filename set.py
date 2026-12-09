@@ -5,8 +5,10 @@
 
 # info = {"priyanka", 22 , "unemployed","still scrolling endless reels", "wants to get successfull","but never tries"}
 # print(info)
+# print(type(info))
 
 # name = {"he","gi"}
+# name = {""}
 # name1 = set()
 # print(type(name1))
 # print(type(name))
@@ -35,16 +37,16 @@
 # cities2 = {"kabul","tokyo","madrid","europe"}
 # cities3 = cities.intersection(cities2)
 # print(cities3)
-# print(cities)
+# # print(cities)
 
 # cities.intersection_update(cities2)
 # print(cities)
 
 
-# cities = {"tokyo","berlin","delhi","seoul","madrid"}
-# cities2 = {"kabul","tokyo","madrid","europe"}
-# cities3 = cities.difference(cities2)
-# print(cities3)
+cities = {"tokyo","berlin","delhi","seoul","madrid"}
+cities2 = {"kabul","tokyo","madrid","europe"}
+cities3 = cities.difference(cities2)
+print(cities3)
 
 
 # cities = {"tokyo","berlin","delhi","seoul","madrid"}
@@ -55,6 +57,6 @@
 
 # the superset() method checks if all the items of a particular set are presenet in the original set. it returns true if all items are present, else it returns false.
 
-cities = {"tokyo","berlin","delhi","seoul","madrid"}
-cities2 = {"kabul","tokyo","madrid","europe"}
-print(cities2.issuperset(cities))
+# cities = {"tokyo","berlin","delhi","seoul","madrid"}
+# cities2 = {"kabul","tokyo","madrid","europe"}
+# print(cities2.issuperset(cities))
