@@ -1,0 +1,73 @@
+### 1. Instance Method
+- A method that works with object (instance) data.
+- Takes `self` as its first parameter.
+- Used to access or modify instance variables.
+
+```python
+class Student:
+    def __init__(self, name):
+        self.name = name
+
+    def show(self):
+        print(self.name)
+```
+
+### 2. Class Method
+- A method that works with class-level data.
+- Takes `cls` as its first parameter.
+- Uses the `@classmethod` decorator.
+- Used to access or modify class variables.
+
+```python
+class Student:
+    school = "ABC School"
+
+    @classmethod
+    def show_school(cls):
+        print(cls.school)
+```
+
+### 3. Static Method
+- A method that does not require instance data (`self`) or class data (`cls`).
+- Does not take `self` or `cls` as its first parameter.
+- Uses the `@staticmethod` decorator.
+- Generally used for utility tasks (reusable supporting operations).
+
+```python
+class Calculator:
+
+    @staticmethod
+    def add(a, b):
+        return a + b
+
+print(Calculator.add(10, 20))
+
+
+Why don't we need self or cls here?
+
+Because the add() method only needs two numbers to perform addition.
+
+It doesn't need:
+- Any object's data (self).
+- Any class data (cls).
+Therefore, we use @staticmethod.
+```
+
+**Output:** `30`
+
+### Difference
+
+| Instance Method | Class Method | Static Method |
+|---|---|---|
+| Uses `self` | Uses `cls` | Uses neither |
+| Works with object data | Works with class data | Independent of object/class data |
+| No decorator required | `@classmethod` | `@staticmethod` |
+
+**Remember:**
+- `self` → Current object.
+- `cls` → Current class.
+- `@staticmethod` → A method that doesn't need object or class data.
+- Utility method → A method that performs a reusable supporting task.
+
+
+
