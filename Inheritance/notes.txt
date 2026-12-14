@@ -71,3 +71,35 @@ Therefore, we use @staticmethod.
 
 
 
+
+
+
+ACCESS MODIFIERS IN PYTHON
+
+Access modifiers define who can access the variables and methods of a class.
+
+Python has 3 types of access modifiers:
+
+1. PUBLIC
+- Can be accessed from anywhere.
+- No underscore is used.
+- Example: name
+
+2. PROTECTED
+- Represented by a single underscore (_).
+- Should be accessed inside the class and its child classes.
+- Example: _name
+
+3. PRIVATE
+- Represented by double underscores (__).
+- Should be accessed only inside the class.
+- Python uses Name Mangling to change its name internally.
+- Example: __name
+
+NOTE:
+Python does not strictly restrict access to protected and private members.
+
+EASY WAY TO REMEMBER:
+- Public = Everyone can access.
+- Protected = Class and child class.
+- Private = Intended for the same class.
